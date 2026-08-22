@@ -1,6 +1,6 @@
 # Hello 👋
 
-# I'm [Luke](www.linkedin.com/in/luke-christian-falaminiano-963396364). 
+ I'm [Luke](www.linkedin.com/in/luke-christian-falaminiano-963396364). 
 # Bachelor of Science in Electronics Engineering 
 
 ### I build and apply what I am exploring and learning
