@@ -1,4 +1,4 @@
-# Hello 👋  I'm [Luke](www.linkedin.com/in/luke-christian-falaminiano-963396364). 
+# Hello 👋  I'm Luke. 
 
 ## Bachelor of Science in Electronics Engineering 
 
