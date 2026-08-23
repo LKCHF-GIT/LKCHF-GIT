@@ -1,4 +1,4 @@
-# Hello 👋  I'm Luke. 
+# Hello I'm Luke 👋. 
 
 ## Bachelor of Science in Electronics Engineering 
 
